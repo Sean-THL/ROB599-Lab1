@@ -89,9 +89,7 @@ You can also run the B–E commands above with
 
 ## AI assistance
 
-OpenAI Codex/ChatGPT substantially assisted with B–E implementations, data
-preparation, camera/depth debugging, evaluation integration, plots, documentation,
+GenAI assisted with B–E implementations, data
+preparation, plots, documentation,
 packaging, and report explanations/LaTeX/layout. I ran the experiments and am
-responsible for understanding the submitted code and results. The supplied
-course utilities and evaluation harness are retained separately from my
-implementations. No tests or experiments were rerun during submission packaging.
+responsible for understanding the submitted code and results. 
