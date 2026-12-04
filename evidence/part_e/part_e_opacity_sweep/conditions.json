@@ -1,0 +1,38 @@
+{
+  "original_e_run": "/home/tk/ROB599/results/part_e_seed42",
+  "c_run": "/home/tk/ROB599/results/scannetpp_c_16views",
+  "thresholds": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "baseline_threshold": 0.1,
+  "robot_radius_m": 0.15,
+  "n_queries": 2000,
+  "seed": 42,
+  "view_ids": [
+    "frame_000000",
+    "frame_000610",
+    "frame_001330",
+    "frame_001950",
+    "frame_002670",
+    "frame_003390",
+    "frame_004010",
+    "frame_004730",
+    "frame_005400",
+    "frame_006070",
+    "frame_006790",
+    "frame_007460",
+    "frame_008130",
+    "frame_008800",
+    "frame_009520",
+    "frame_010190"
+  ],
+  "scene": "/home/tk/ROB599/data/scannetpp_a08dda47a8_cv",
+  "max_scale_m": 0.5,
+  "k_neighbors": 8,
+  "max_neighbor_dist_m": 0.3,
+  "filter_order": "opacity/scale filter, then recompute neighbour filter among survivors",
+  "scope": "post-hoc sensitivity on the SAME saved evaluation queries; no independent tuning/validation split",
+  "baseline_predictions_match": true
+}

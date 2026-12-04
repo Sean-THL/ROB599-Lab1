@@ -1,0 +1,72 @@
+{
+  "run_name": "vggt_d1",
+  "seed": 42,
+  "notes": "",
+  "params": {
+    "data_root": "/home/tk/ROB599/data/scannetpp_a08dda47a8_cv",
+    "view_ids": [
+      "frame_000000",
+      "frame_000610",
+      "frame_001330",
+      "frame_001950",
+      "frame_002670",
+      "frame_003390",
+      "frame_004010",
+      "frame_004730",
+      "frame_005400",
+      "frame_006070",
+      "frame_006790",
+      "frame_007460",
+      "frame_008130",
+      "frame_008800",
+      "frame_009520",
+      "frame_010190"
+    ],
+    "model": "facebook/VGGT-1B released weights",
+    "vggt_version": "0.0.1",
+    "preprocessing": "official load_and_preprocess_images, crop mode",
+    "point_source": "predicted depth unprojected with predicted cameras",
+    "confidence_threshold": 0.0,
+    "timing_scope": "RGB preprocessing, transfers, forward, decoding, point conversion; excludes model loading/download; no warmup",
+    "memory_scope": "peak PyTorch CUDA allocation, includes model weights; excludes reserved memory and non-PyTorch allocations",
+    "input_cameras": "none; scene cameras are not passed to VGGT",
+    "gt_sampling_seed": 42,
+    "recon_threshold_m": 0.05,
+    "alignment_method": "one camera-centre Umeyama Sim(3); no mesh ICP",
+    "gt_sample_count": 200000,
+    "error_colors": "blue=0m, red>=3*threshold; full point cloud, no error filtering"
+  },
+  "results": {
+    "d1": {
+      "n_views": 16,
+      "n_points": 3248896,
+      "wall_clock_s": 1.4171364200301468,
+      "peak_gpu_mb": 8952.125
+    },
+    "d2": {
+      "ate_rmse_m": 0.05191102183698051,
+      "ate_median_m": 0.040697571113582326,
+      "scale_factor": 2.3351765911308577,
+      "mean_rotation_error_deg": 1.5459781091851519,
+      "median_rotation_error_deg": 1.4256252077741483,
+      "n_views": 16,
+      "sim3": "[[ 2.05867946  0.84617001 -0.70631785  1.24499844]\n [ 1.10199659 -1.55000321  1.35504364  1.65872477]\n [ 0.02218349 -1.52791887 -1.76579204  1.35906103]\n [ 0.          0.          0.          1.        ]]"
+    },
+    "d3": {
+      "accuracy_mean_m": 0.05421420995075038,
+      "accuracy_median_m": 0.022789718688454814,
+      "completeness_mean_m": 0.2420189489606867,
+      "completeness_median_m": 0.04077787557187586,
+      "precision": 0.7980914132062091,
+      "recall": 0.531445,
+      "f_score": 0.638029446773174,
+      "threshold_m": 0.05
+    }
+  },
+  "hostname": "ROB-DASC-06U",
+  "python": "3.11.18",
+  "platform_": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "numpy": "1.26.4",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "git_commit": "0cccacb"
+}

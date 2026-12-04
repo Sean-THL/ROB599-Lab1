@@ -38,6 +38,7 @@ dependencies:
       - matplotlib>=3.7
       - scikit-image>=0.21
       - pillow
+      - lz4                         # measured ScanNet++ iPhone depth decoding
       - pytest>=7.4
       - tqdm
       - torch==2.5.1                 # Linux wheel = CUDA 12.4; macOS wheel = CPU/MPS

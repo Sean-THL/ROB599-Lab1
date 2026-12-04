@@ -14,7 +14,7 @@ lab1 = ["scikit-image>=0.21", "matplotlib>=3.7", "open3d==0.18.0", "plyfile", "p
 dev = ["pytest>=7.4"]
 
 [tool.setuptools]
-packages = ["rob498", "rob498.tests"]
+packages = ["rob498", "rob498.tests", "lab1"]
 
 [tool.pytest.ini_options]
 testpaths = ["rob498/tests", "lab1/tests"]

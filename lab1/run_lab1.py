@@ -56,6 +56,11 @@ def main() -> int:
     ap.add_argument("--robot-radius", type=float, default=0.15,
                     help="Part E: radius (m) of the spherical "
                          "robot, the same for every representation and the GT.")
+    ap.add_argument("--e-b-run", type=Path, help="Saved B voxel directory for Part E")
+    ap.add_argument("--e-c-run", type=Path, help="C run fitted on the selected D views")
+    ap.add_argument("--e-d-run", type=Path, help="Saved D run with predictions and Sim(3)")
+    ap.add_argument("--e-n-queries", type=int, default=2000)
+    ap.add_argument("--e-obstacle-classes", nargs="+", help="Exact obstacle class names; defaults in part_e.py")
     args = ap.parse_args()
 
     if not args.data.exists():
@@ -137,12 +142,27 @@ def _run_part(part, args, manifest, table) -> None:
             "align_to_ground_truth, evaluate_geometry with its sim3.")
     if part == "e":
         import downstream  # noqa: F401
-        raise NotImplementedError(
-            "Part E: implement SegmentationOccupancy, SplatOccupancy, "
-            "FeedForwardOccupancy and the TSDFOccupancy baseline, "
-            "label_ground_truth_occupancy on sample_task_configurations, then evaluate_representations -- "
-            "which holds the query procedure fixed, as E2 requires. Finish with "
-            "find_ranking_flip and explain the mechanism.")
+        from lab1.part_e import main as run_e
+        if not all((args.e_b_run, args.e_c_run, args.e_d_run)):
+            raise ValueError("Part E needs --e-b-run, --e-c-run and --e-d-run saved artifact directories")
+        command = ["--data", str(args.data), "--out", str(args.out / "part_e"),
+                   "--b-run", str(args.e_b_run), "--c-run", str(args.e_c_run),
+                   "--d-run", str(args.e_d_run), "--robot-radius", str(args.robot_radius),
+                   "--n-queries", str(args.e_n_queries), "--seed", str(args.seed),
+                   "--recon-threshold", str(args.recon_threshold)]
+        if args.e_obstacle_classes:
+            command += ["--obstacle-classes", *args.e_obstacle_classes]
+        bundle = run_e(command)
+        for row, name in zip(table.rows, ["segmentation", "3dgs", "vggt", "tsdf"]):
+            rates = bundle["collision"][name]
+            row[1:] = [bundle["geometry"][name]["f_score"], rates["memory_mb"],
+                       rates["build_time_s"], rates["query_latency_ms"],
+                       rates["balanced_accuracy"], rates["false_negative_rate"]]
+        table.notes = ("Fidelity = geometry F-score at the shared reconstruction threshold. "
+                       "Task metric = balanced collision accuracy. Memory is collision payload MiB; "
+                       "build time excludes prior training/fitting/inference. Full FP/FN rates in Part E outputs.")
+        manifest.add_result("part_e", bundle)
+        return
 
 
 if __name__ == "__main__":

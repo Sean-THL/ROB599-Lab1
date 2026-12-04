@@ -1,0 +1,13 @@
+{
+  "fp_budget": 0.1,
+  "memory_budget_mib": 1024,
+  "latency_budget_ms": 1.0,
+  "eligible": [],
+  "lowest_fn_within_budgets": null,
+  "limitations": [
+    "one scene/trial",
+    "GT-assisted VGGT scale",
+    "segmentation excludes nonselected physical classes",
+    "TSDF unknown policy and Gaussian occupancy boundary are modelling choices"
+  ]
+}

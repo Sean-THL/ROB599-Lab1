@@ -1,0 +1,39 @@
+{
+  "classes": [
+    "wall",
+    "floor",
+    "ceiling",
+    "table",
+    "door",
+    "cabinet",
+    "chair",
+    "sofa",
+    "bed"
+  ],
+  "class_ids": [
+    0,
+    2,
+    1,
+    3,
+    4,
+    6,
+    9,
+    23,
+    25
+  ],
+  "per_class_iou": [
+    0.4996589591975286,
+    0.8754647025903421,
+    0.741051582739327,
+    0.25424134219473443,
+    0.049566066852604306,
+    0.035562757807896285,
+    0.2938579759114938,
+    0.0,
+    0.008394595668587324
+  ],
+  "subset_miou": 0.306421998106946,
+  "overall_miou": 0.05484887007251464,
+  "source": "/home/tk/ROB599/results/scannetpp100_seed42/voxel_5cm/metrics.json",
+  "scope": "Part B prepared validation subset; absent IoUs excluded from mean"
+}

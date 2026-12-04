@@ -1,0 +1,80 @@
+[
+  {
+    "tp": 666,
+    "fp": 649,
+    "fn": 70,
+    "tn": 615,
+    "false_positive_rate": 0.5134493670886076,
+    "false_negative_rate": 0.09510869565217392,
+    "precision": 0.5064638783269962,
+    "recall": 0.904891304347826,
+    "accuracy": 0.6405,
+    "query_latency_ms": 0.6797081346157938,
+    "memory_mb": 1.772735595703125,
+    "description": "Keep opacity > 0.1, max axis < 0.5 m, mean 8-neighbor distance <= 0.3 m (neighbor filter only when enough candidates exist); 19363/20000 Gaussians retained. Occupied if min Mahalanobis distance squared <= 1 using Sigma + (0.15 m)^2 I: approximate robot inflation, not exact collision geometry; O(G) per query. Memory counts resident NumPy array buffers in MiB.",
+    "opacity_threshold": 0.1,
+    "retained_gaussians": 19363,
+    "geometry": {
+      "accuracy_mean_m": 0.14242664195046864,
+      "accuracy_median_m": 0.10672872431120288,
+      "completeness_mean_m": 0.24699330266356964,
+      "completeness_median_m": 0.10179302064949422,
+      "precision": 0.2746475236275371,
+      "recall": 0.19646,
+      "f_score": 0.22906555206927728,
+      "threshold_m": 0.05
+    }
+  },
+  {
+    "tp": 245,
+    "fp": 84,
+    "fn": 491,
+    "tn": 1180,
+    "false_positive_rate": 0.06645569620253164,
+    "false_negative_rate": 0.6671195652173914,
+    "precision": 0.7446808510638298,
+    "recall": 0.3328804347826087,
+    "accuracy": 0.7125,
+    "query_latency_ms": 0.05823979084379971,
+    "memory_mb": 0.136962890625,
+    "description": "Keep opacity > 0.3, max axis < 0.5 m, mean 8-neighbor distance <= 0.3 m (neighbor filter only when enough candidates exist); 1496/20000 Gaussians retained. Occupied if min Mahalanobis distance squared <= 1 using Sigma + (0.15 m)^2 I: approximate robot inflation, not exact collision geometry; O(G) per query. Memory counts resident NumPy array buffers in MiB.",
+    "opacity_threshold": 0.3,
+    "retained_gaussians": 1496,
+    "geometry": {
+      "accuracy_mean_m": 0.10452040822688206,
+      "accuracy_median_m": 0.061441784769406725,
+      "completeness_mean_m": 0.6702294709650388,
+      "completeness_median_m": 0.5315036928274637,
+      "precision": 0.43716577540106955,
+      "recall": 0.033365,
+      "f_score": 0.061998223533089356,
+      "threshold_m": 0.05
+    }
+  },
+  {
+    "tp": 36,
+    "fp": 3,
+    "fn": 700,
+    "tn": 1261,
+    "false_positive_rate": 0.0023734177215189874,
+    "false_negative_rate": 0.9510869565217391,
+    "precision": 0.9230769230769231,
+    "recall": 0.04891304347826087,
+    "accuracy": 0.6485,
+    "query_latency_ms": 0.008992902468889952,
+    "memory_mb": 0.008148193359375,
+    "description": "Keep opacity > 0.5, max axis < 0.5 m, mean 8-neighbor distance <= 0.3 m (neighbor filter only when enough candidates exist); 89/20000 Gaussians retained. Occupied if min Mahalanobis distance squared <= 1 using Sigma + (0.15 m)^2 I: approximate robot inflation, not exact collision geometry; O(G) per query. Memory counts resident NumPy array buffers in MiB.",
+    "opacity_threshold": 0.5,
+    "retained_gaussians": 89,
+    "geometry": {
+      "accuracy_mean_m": 0.0729657083856892,
+      "accuracy_median_m": 0.04418829018602176,
+      "completeness_mean_m": 1.3627608647825518,
+      "completeness_median_m": 1.4070221091050223,
+      "precision": 0.5617977528089888,
+      "recall": 0.00332,
+      "f_score": 0.006600990784857805,
+      "threshold_m": 0.05
+    }
+  }
+]

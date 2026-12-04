@@ -1,0 +1,10 @@
+{
+  "accuracy_mean_m": 0.0927815877720394,
+  "accuracy_median_m": 0.033701045565191046,
+  "completeness_mean_m": 1.2241234973637054,
+  "completeness_median_m": 1.4084450595077032,
+  "f_score": 0.22431103114076187,
+  "precision": 0.6413575565361279,
+  "recall": 0.135925,
+  "threshold_m": 0.05
+}

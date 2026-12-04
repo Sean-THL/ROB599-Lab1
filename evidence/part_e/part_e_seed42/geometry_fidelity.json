@@ -1,0 +1,42 @@
+{
+  "segmentation": {
+    "accuracy_mean_m": 0.06404037631146298,
+    "accuracy_median_m": 0.02872108118173007,
+    "completeness_mean_m": 0.2791794603173027,
+    "completeness_median_m": 0.08745535567488939,
+    "precision": 0.6798857740417488,
+    "recall": 0.37473,
+    "f_score": 0.4831590848110695,
+    "threshold_m": 0.05
+  },
+  "3dgs": {
+    "accuracy_mean_m": 0.14242664195046864,
+    "accuracy_median_m": 0.10672872431120288,
+    "completeness_mean_m": 0.24699330266356964,
+    "completeness_median_m": 0.10179302064949422,
+    "precision": 0.2746475236275371,
+    "recall": 0.19646,
+    "f_score": 0.22906555206927728,
+    "threshold_m": 0.05
+  },
+  "vggt": {
+    "accuracy_mean_m": 0.05421420995075038,
+    "accuracy_median_m": 0.022789718688454814,
+    "completeness_mean_m": 0.2420189489606867,
+    "completeness_median_m": 0.04077787557187586,
+    "precision": 0.7980914132062091,
+    "recall": 0.531445,
+    "f_score": 0.638029446773174,
+    "threshold_m": 0.05
+  },
+  "tsdf": {
+    "accuracy_mean_m": 0.07002412167552108,
+    "accuracy_median_m": 0.030377531698281186,
+    "completeness_mean_m": 0.27333376560909006,
+    "completeness_median_m": 0.06544666930657037,
+    "precision": 0.6452408589669182,
+    "recall": 0.45268,
+    "f_score": 0.5320741101721713,
+    "threshold_m": 0.05
+  }
+}

@@ -1,0 +1,101 @@
+class_id,class_name,iou,validation_gt_points
+0,wall,0.46058898656466696,384626
+1,ceiling,0.799932232040539,221458
+2,floor,0.8905582560023567,179564
+3,table,0.22230365684307976,44461
+4,door,0.04887868620872329,43650
+5,ceiling lamp,0.5655817872673378,61308
+6,cabinet,0.012728595178719868,12791
+7,blinds,0.003644854490574634,16926
+8,curtain,0.009962580737421647,9366
+9,chair,0.0746065696842642,25367
+10,storage cabinet,0.006740207033414979,53412
+11,office chair,0.0,15392
+12,bookshelf,0.032767700409596257,26285
+13,whiteboard,0.0,13614
+14,window,0.15358231072778433,29226
+15,box,0.007489087985297496,19737
+16,window frame,0.020008981587745122,14723
+17,monitor,0.018440078872416565,20372
+18,shelf,0.3112181202068843,28208
+19,doorframe,0.0,25917
+20,pipe,0.08457868380584362,12840
+21,heater,0.2618950023648116,24985
+22,kitchen cabinet,0.0,12328
+23,sofa,0.0,619
+24,windowsill,0.15833663366336634,9439
+25,bed,0.0015300370430020938,2893
+26,shower wall,0.0,33938
+27,trash can,0.08941413586184783,13466
+28,book,0.0,469
+29,plant,0.0,0
+30,blanket,0.0,0
+31,tv,0.0,2778
+32,computer tower,0.013437716304269995,2512
+33,kitchen counter,0.0,1297
+34,refrigerator,0.0,4943
+35,jacket,0.0,908
+36,electrical duct,0.0,2770
+37,sink,0.0,8468
+38,bag,0.0,1204
+39,picture,0.0,1903
+40,pillow,0.0,0
+41,towel,0.002531645569620253,23295
+42,suitcase,0.0,2730
+43,backpack,0.007733007733007733,2214
+44,crate,0.0,912
+45,keyboard,0.0,2089
+46,rack,,0
+47,toilet,0.0,7659
+48,paper,0.0,1753
+49,printer,0.0,1203
+50,poster,,0
+51,painting,,0
+52,microwave,0.020942408376963352,861
+53,board,0.0,5837
+54,shoes,0.0,377
+55,socket,0.0,1895
+56,bottle,0.0,3176
+57,bucket,0.0,3324
+58,cushion,,0
+59,basket,0.0,533
+60,shoe rack,,0
+61,telephone,0.0,1635
+62,file folder,,0
+63,cloth,0.0,1445
+64,blind rail,,0
+65,laptop,0.0,550
+66,plant pot,0.0,212
+67,exhaust fan,0.0,262
+68,cup,0.0,593
+69,coat hanger,,0
+70,light switch,0.0,322
+71,speaker,,0
+72,table lamp,,0
+73,air vent,,0
+74,clothes hanger,0.0,3208
+75,kettle,0.0,393
+76,smoke detector,0.0,357
+77,container,,0
+78,power strip,0.0,491
+79,slippers,,0
+80,paper bag,,0
+81,mouse,0.0,288
+82,cutting board,0.0,158
+83,toilet paper,0.0,593
+84,paper towel,0.0,63
+85,pot,,0
+86,clock,,0
+87,pan,0.0,107
+88,tap,0.0,322
+89,jar,0.0,22
+90,soap dispenser,0.0,52
+91,binder,,0
+92,bowl,,0
+93,tissue box,0.0,160
+94,whiteboard eraser,0.0,70
+95,toilet brush,0.0,1015
+96,spray bottle,,0
+97,headphones,,0
+98,stapler,,0
+99,marker,,0

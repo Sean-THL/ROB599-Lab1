@@ -591,6 +591,8 @@ def main():
     parser.add_argument("--out", type=Path,
                         help="New output folder; default: results/c1_<timestamp>")
     parser.add_argument("--load", type=Path, help="Saved splats.npz; skip fitting")
+    parser.add_argument("--views-from", type=Path,
+                        help="VGGT predictions.npz: fit using exactly its recorded training view IDs")
     parser.add_argument("--evaluate", action="store_true",
                         help="Render held-out views, save image pairs and PSNR/SSIM/LPIPS")
     parser.add_argument("--geometry", action="store_true",
@@ -630,6 +632,13 @@ def main():
 
     # 1. Load the scene. Existing exported data is reused, not regenerated.
     scene = load_eval_scene(args.data)
+    if args.views_from is not None:
+        with np.load(args.views_from, allow_pickle=False) as saved:
+            names = saved["view_ids"].tolist()
+        if (not isinstance(names, list) or not names or len(set(names)) != len(names)
+                or not set(names) <= set(scene.train)):
+            parser.error("views-from must contain unique IDs from this scene's training views")
+        scene.train = names
     if not scene.train:
         parser.error("The scene has no training views")
     print(f"Scene: {args.data} | {len(scene.train)} train / {len(scene.test)} held-out views",
@@ -642,6 +651,8 @@ def main():
     manifest = RunManifest(run_name=prefix, seed=args.seed)
     manifest.add_param("data_root", str(args.data.resolve()))
     manifest.add_param("training_views", scene.train)
+    if args.views_from is not None:
+        manifest.add_param("views_from", str(args.views_from.resolve()))
     manifest.add_param("held_out_views", scene.test)
     manifest.add_param("resolution", [scene.width, scene.height])
     manifest.add_param("gsplat_version", version("gsplat"))

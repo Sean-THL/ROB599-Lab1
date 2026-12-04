@@ -1,0 +1,19 @@
+{
+  "fidelity": "geometry F-score at the shared threshold (higher better)",
+  "task": "false-negative rate (lower better); inspect FP rates alongside it",
+  "pairs": [
+    [
+      "segmentation",
+      "3dgs"
+    ],
+    [
+      "tsdf",
+      "segmentation"
+    ],
+    [
+      "tsdf",
+      "3dgs"
+    ]
+  ],
+  "forced_flip": false
+}

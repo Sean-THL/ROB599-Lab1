@@ -1,0 +1,22 @@
+{
+  "accuracy_mean_m": 0.14242664195046864,
+  "accuracy_median_m": 0.10672872431120288,
+  "completeness_mean_m": 0.24699330266356964,
+  "completeness_median_m": 0.10179302064949422,
+  "f_score": 0.22906555206927728,
+  "filters": {
+    "k_neighbors": 8,
+    "max_neighbor_dist_m": 0.3,
+    "max_scale_m": 0.5,
+    "opacity_threshold": 0.1
+  },
+  "gaussians_before": 20000,
+  "gt_sample_count": 200000,
+  "gt_sampling_seed": 42,
+  "method": "filtered Gaussian centres; shape and orientation not reconstructed",
+  "points_after": 19363,
+  "precision": 0.2746475236275371,
+  "recall": 0.19646,
+  "threshold_m": 0.05,
+  "training_sensor_to_gt_median_m": 0.029431229656864896
+}

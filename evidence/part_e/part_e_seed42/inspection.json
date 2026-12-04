@@ -1,0 +1,90 @@
+{
+  "n_queries": 2000,
+  "gt_collisions": 736,
+  "gt_free": 1264,
+  "robot_radius_m": 0.15,
+  "scope": "inspection of saved arrays; no model or harness reruns",
+  "segmentation": {
+    "sensor_points": 39414,
+    "retained_obstacle_points": 24863,
+    "false_negatives": 106,
+    "fn_with_sensor_point_in_radius_but_excluded_class": 46,
+    "fn_with_no_sensor_point_in_radius": 60,
+    "nearest_excluded_predicted_classes": {
+      "ceiling lamp": 2,
+      "box": 1,
+      "shelf": 2,
+      "pipe": 8,
+      "plant": 12,
+      "blanket": 3,
+      "jacket": 7,
+      "sink": 1,
+      "bag": 1,
+      "pillow": 5,
+      "backpack": 2,
+      "microwave": 1,
+      "cloth": 1
+    },
+    "interpretation": "Predicted classes, not GT object identities. Coverage misses can include depth noise and downsampling."
+  },
+  "tsdf": {
+    "grid_shape": [
+      173,
+      173,
+      173
+    ],
+    "voxel_m": 0.04,
+    "known_queries": 1861,
+    "unknown_queries": 139,
+    "fp_total": 134,
+    "fp_in_unknown_space": 80,
+    "fp_in_observed_grid": 54,
+    "fn_total": 161,
+    "fn_in_unknown_space": 0,
+    "fn_interpolated_distance_m_percentiles_0_50_100": [
+      0.151469529149934,
+      0.2498825877332429,
+      0.30000000000000004
+    ],
+    "interpretation": "Misses in known cells show clearance overestimation versus GT; this alone cannot distinguish fusion noise, resolution and sensor error."
+  },
+  "3dgs": {
+    "retained_gaussians": 19363,
+    "fp_total": 649,
+    "fp_with_nearest_retained_centre_beyond_robot_radius": 46,
+    "fp_centre_distance_m_percentiles_0_50_100": [
+      0.00735794124564738,
+      0.0872406620737582,
+      0.2379567761195618
+    ],
+    "interpretation": "Flags the contribution of finite ellipsoid extent/inflation compared with a centre-only radius rule, not a new experiment or ground-truth-based filter."
+  },
+  "budgets": {
+    "segmentation": {
+      "fp_pass": false,
+      "memory_pass": true,
+      "latency_pass": true
+    },
+    "3dgs": {
+      "fp_pass": false,
+      "memory_pass": true,
+      "latency_pass": true
+    },
+    "vggt": {
+      "fp_pass": false,
+      "memory_pass": true,
+      "latency_pass": true
+    },
+    "tsdf": {
+      "fp_pass": false,
+      "memory_pass": true,
+      "latency_pass": true
+    }
+  },
+  "balanced_accuracy": {
+    "segmentation": 0.8548087506879471,
+    "3dgs": 0.6957209686296093,
+    "vggt": 0.8412991882223445,
+    "tsdf": 0.837618670886076
+  }
+}

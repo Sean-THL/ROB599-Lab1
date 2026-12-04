@@ -1,0 +1,14 @@
+{
+  "filters": {
+    "k_neighbors": 8,
+    "max_neighbor_dist_m": 0.3,
+    "max_scale_m": 0.5,
+    "opacity_threshold": 0.1
+  },
+  "gaussians_before": 20000,
+  "gt_sample_count": 200000,
+  "gt_sampling_seed": 42,
+  "method": "filtered Gaussian centres; shape and orientation not reconstructed",
+  "points_after": 18571,
+  "threshold_m": 0.05
+}
